@@ -89,7 +89,7 @@
 
 ## 怎么读
 
-- 每条事实后面写着出处和可靠度：
+- 每条事实后面写着出处和可靠度（先看机构性质，再看是否一手原件与有无结论支撑）：
   - **A**：标准原文或目录、政府、海关、统计局、行业协会官方、上市公司公告；
   - **B**：权威媒体、检测认证机构、行业研究报告、学术论文；
   - **C**：企业官网、行业网站、电商平台规则页；
@@ -131,8 +131,8 @@
 
 ## English
 
-**China Manufacturing Industry Knowledge Base**: 52 industry libraries covering all 31 manufacturing divisions of China's national classification (GB/T 4754-2017). Each library includes a guide, two source lists and 11 chapters on terminology, product specs, materials and process cost, standards and certification (China, EU, US), quality inspection, quoting, export channels, FAQ, and where AI can be applied in that industry. Sources are graded A–D. Content is in Chinese.
+**China Manufacturing Industry Knowledge Base**: 52 industry libraries with knowledge entries for all 31 manufacturing divisions of China's national classification (GB/T 4754-2017); directory coverage does not mean every statistical subclass is fully written. Each library includes a guide, two source lists and 11 chapters on terminology, product specs, materials and process cost, standards and certification (China, EU, US), quality inspection, quoting, export channels, FAQ, and where AI can be applied in that industry. Sources are graded A–D. Content is in Chinese.
 
 Maintained by Wen Xu (徐汶), an AI engineer for export-oriented factories in China. Website: https://zhizaofde.com. Licensed CC BY 4.0. **If this helps you, please give it a Star.**
 
-更新：2026-12-21
+更新：2026-12-22
