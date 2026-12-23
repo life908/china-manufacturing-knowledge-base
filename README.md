@@ -9,6 +9,12 @@
 
 **觉得有用，请点右上角 Star：收藏项目、支持作者。** 你的 Star 能让更多工厂的人找到这份资料。
 
+## 有签字、有报告，能否解除限制？
+
+[九题反证复测](https://zhizaofde.com/wiki/#counterevidence) · [三卷分发与评分](blind-test/challenge/method.md) · [81 条闭卷原答（CSV）](engineering-challenge.csv) · [带专业卡复练（CSV）](engineering-checklist.csv) · [现场追问卡](blind-test/challenge/playbook.md)
+
+九个模拟场景各给两种结局。三卷都识别了干扰材料，均有两题漏写关键动作。换成专业审查卡后，动作补齐了，仍出现一次把推断写成事实的情况。单次 AI 评阅，不能代替现场验证。
+
 ## 新证据来了，AI 会主动改判吗？
 
 [逐题练习](https://zhizaofde.com/wiki/#blind-test) · [复测方法与分卷](blind-test/protocol.md) · [两轮答卷和逐题评分（CSV）](engineering-blind-test.csv)
