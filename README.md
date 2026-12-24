@@ -9,6 +9,12 @@
 
 **觉得有用，请点右上角 Star：收藏项目、支持作者。** 你的 Star 能让更多工厂的人找到这份资料。
 
+## 换零件，判断还管用吗？
+
+[九题陌生工况迁移测试](https://zhizaofde.com/wiki/#transfer-test) · [复测分卷和评分方法](blind-test/transfer/method.md) · [54 条回答及评语（CSV）](engineering-transfer.csv)
+
+同一批新工单，三组的预读条件不同。无材料组 7/9、旧案例组 9/9、通用原则组 7/9 完整写出证据缺口、首轮动作和补证后的裁决。差异集中在如何抽样、如何比较产出、如何拆分费用。仅为单次模拟试验。
+
 ## 有签字、有报告，能否解除限制？
 
 [九题反证复测](https://zhizaofde.com/wiki/#counterevidence) · [三卷分发与评分](blind-test/challenge/method.md) · [81 条闭卷原答（CSV）](engineering-challenge.csv) · [带专业卡复练（CSV）](engineering-checklist.csv) · [现场追问卡](blind-test/challenge/playbook.md)
@@ -174,4 +180,4 @@
 
 Maintained by Wen Xu (徐汶), an AI engineer for export-oriented factories in China. Website: https://zhizaofde.com. Licensed CC BY 4.0. **If this helps you, please give it a Star.**
 
-更新：2026-12-23
+更新：2026-12-24
