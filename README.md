@@ -9,6 +9,14 @@
 
 **觉得有用，请点右上角 Star：收藏项目、支持作者。** 你的 Star 能让更多工厂的人找到这份资料。
 
+## 工程判断在什么情况下要换方法？
+
+[查 350 条工程判断](https://zhizaofde.com/wiki/#judgments) · [下载完整 CSV](engineering-judgments.csv) · [四道漏项的公开证据](blind-test/cross-industry/evidence.md) · [复核表](engineering-evidence-review.csv)
+
+七个行业各 50 条，每条新增**底层原理、成立前提、失效信号、替代方法、风险兜底**。例如导热垫翻面后还能扫码，就要拿实物和规定接触面比对。核算逐片检查成本时，还要查原单价含了什么。
+
+复核四道模拟题用了 10 份公开资料。保留历史答卷和评语，另列证据支持的环节和无法推出的结论。新增判断均为编辑推演，未经企业现场验证。
+
 ## 换了行业，哪些做法还能照用？
 
 [五行业对照表](https://zhizaofde.com/wiki/#cross-industry) · [方法与分卷](blind-test/cross-industry/method.md) · [45 题两轮答卷](engineering-cross-industry.csv) · [18 题同业对照](engineering-cross-controls.csv)
