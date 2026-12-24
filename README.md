@@ -9,6 +9,12 @@
 
 **觉得有用，请点右上角 Star：收藏项目、支持作者。** 你的 Star 能让更多工厂的人找到这份资料。
 
+## 换了行业，哪些做法还能照用？
+
+[五行业对照表](https://zhizaofde.com/wiki/#cross-industry) · [方法与分卷](blind-test/cross-industry/method.md) · [45 题两轮答卷](engineering-cross-industry.csv) · [18 题同业对照](engineering-cross-controls.csv)
+
+九条原理各测五次。按模拟工单预设，只有把工艺范围和额外质量成本写进报价这项做法，五题都能沿用。混料之后，一桶一张原料证明会丢失来源。AI 在 45 题中有 38 题分类与预设相同，41 题处置符合评阅要求。另设的 18 题单独计分。
+
 ## 换零件，判断还管用吗？
 
 [九题陌生工况迁移测试](https://zhizaofde.com/wiki/#transfer-test) · [复测分卷和评分方法](blind-test/transfer/method.md) · [54 条回答及评语（CSV）](engineering-transfer.csv)
