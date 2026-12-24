@@ -1,7 +1,7 @@
 # 中国制造业行业知识库：行业入门、询盘核对与AI场景参考
 
 这是面向工厂人员、外贸、采购和海外买家的中文制造业参考资料库，可用于行业入门、询盘条件核对、新员工学习与制造业 AI 应用研究。
-项目按 GB/T 4754-2017 制造业 31 个大类设置知识入口，当前有 52 个库（含 1 个通用母库和 51 个行业/通用子库），每库 14 份 Markdown 文档。各库实际覆盖范围见对应 README；目录入口覆盖不等于每个统计子类都已完整编写。内容由 AI 辅助整理并持续核对，用于实际报价、合规判断或合同时，请回到原始来源及项目条件确认。
+项目按 GB/T 4754-2017 制造业 31 个大类设置知识入口，当前有 52 个库（含 1 个通用母库和 51 个行业/通用子库），每库 14 份 Markdown 文档，**共 728 篇**。各库实际覆盖范围见对应 README；目录入口覆盖不等于每个统计子类都已完整编写。内容由 AI 辅助整理并持续核对，用于实际报价、合规判断或合同时，请回到原始来源及项目条件确认。
 
 每库 14 份文档，包括 1 份导读、11 章正文和 2 份来源清单。正文包括行业概览、术语词典、产品分类与参数、材料工艺与成本、标准认证与法规、质量与检测、报价与交易、外贸与渠道、常见问答、权威来源与专家观点、AI 落地场景地图。
 
@@ -182,7 +182,7 @@
 
 ## English
 
-**China Manufacturing Industry Knowledge Base**: 52 industry libraries with knowledge entries for all 31 manufacturing divisions of China's national classification (GB/T 4754-2017); directory coverage does not mean every statistical subclass is fully written. Each library includes a guide, two source lists and 11 chapters on terminology, product specs, materials and process cost, standards and certification (China, EU, US), quality inspection, quoting, export channels, FAQ, and where AI can be applied in that industry. Sources are graded A–D. Content is in Chinese.
+**China Manufacturing Industry Knowledge Base**: 52 industry libraries (728 Markdown files in total) with knowledge entries for all 31 manufacturing divisions of China's national classification (GB/T 4754-2017); directory coverage does not mean every statistical subclass is fully written. Each library includes a guide, two source lists and 11 chapters on terminology, product specs, materials and process cost, standards and certification (China, EU, US), quality inspection, quoting, export channels, FAQ, and where AI can be applied in that industry. Sources are graded A–D. Content is in Chinese.
 
 Maintained by Wen Xu (徐汶), an AI engineer for export-oriented factories in China. Website: https://zhizaofde.com. Licensed CC BY 4.0. **If this helps you, please give it a Star.**
 
