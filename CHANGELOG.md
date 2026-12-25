@@ -2,6 +2,7 @@
 
 | 日期 | 库 | 改了什么 | 谁指出的 |
 |---|---|---|---|
+| 2026-12-25 | 七行业工程判断 | [350 题三组全量盲测](blind-test/three-arm/method.md)。公开 [1,050 对答卷](engineering-three-arm.csv)、[分层结果](engineering-three-arm-results.csv)与匿名复评。模拟工单，单次运行。 | 编者 |
 | 2026-12-24 | 七行业工程判断 | [350 条原判断](engineering-judgments.csv)在原 12 列后追加底层原理、成立前提、失效信号、替代方法和风险兜底。对照 10 份公开资料[复核四处漏项](blind-test/cross-industry/evidence.md)，保留历史评分。 | 编者 |
 | 2026-12-24 | 跨行业迁移 | [九条原理在五行业的适用条件](blind-test/cross-industry/method.md)，附 [45 题复核](engineering-cross-industry.csv) 和 [18 题同业对照](engineering-cross-controls.csv)。均为模拟工况，分类和处置分别评阅。 | 编者 |
 | 2026-12-24 | 陌生工况迁移测试 | 九个新工单，三种预读条件。[两轮答卷](engineering-transfer.csv)与[匿名评阅及复测方法](blind-test/transfer/method.md)公开，旧题评分不变。 | 编者 |
