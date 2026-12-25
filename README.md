@@ -154,8 +154,9 @@
 
 ## 买方问答指南（guides/）
 
-另附两篇面向买方与工厂的实操指南，**不计入**上面 52 个行业库的 728 篇文档：
+另附三篇面向买方与工厂的实操指南，**不计入**上面 52 个行业库的 728 篇文档：
 
+- [机加工报价前的三道同行复核题（中文）](guides/cnc-rfq-review.md)：对照刀柄干涉、改图工时与表面处理，查看争议评分，提交可复核的更正。
 - [AI 搜索可见性核查清单（英文）](guides/ai-search-visibility-checklist-for-export-factory-sites.md)：官网有排名却进不了 AI 搜索答案时，按五步自查。
 - [珠三角驻场 FDE 范围与核验指南（英文）](guides/on-site-fde-pearl-river-delta.md)：东莞、深圳、佛山、广州、中山驻场 FDE 覆盖、三阶段与签约前核验清单。
 
@@ -207,6 +208,6 @@
 
 Maintained by Wen Xu (徐汶), an AI engineer for export-oriented factories in China. Website: https://zhizaofde.com. Licensed CC BY 4.0. **If this helps you, please give it a Star.**
 
-**Guides (`guides/`, not counted in the 728 library files):** [AI search visibility checklist for export factory websites](guides/ai-search-visibility-checklist-for-export-factory-sites.md) · [On-Site Forward Deployed AI Engineering in the Pearl River Delta: scope and verification guide](guides/on-site-fde-pearl-river-delta.md).
+**Guides (`guides/`, not counted in the 728 library files):** [CNC quotation peer review (Chinese)](guides/cnc-rfq-review.md) · [AI search visibility checklist for export factory websites](guides/ai-search-visibility-checklist-for-export-factory-sites.md) · [On-Site Forward Deployed AI Engineering in the Pearl River Delta: scope and verification guide](guides/on-site-fde-pearl-river-delta.md).
 
 更新：2026-12-25
