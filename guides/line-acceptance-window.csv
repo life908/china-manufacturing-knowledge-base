@@ -1,0 +1,8 @@
+case,lot,record,machine,start,end,clock_verified
+W1,L1,A1,A,09:00,09:40,yes
+W1,L1,B1,B,09:08,09:43,yes
+W2,L1,A2,A,09:00,09:40,yes
+W2,L1,B2,B,09:08,09:20,yes
+W2,L1,B3,B,09:22,09:43,yes
+W3,L1,A3,A,09:00,09:40,yes
+W3,L1,B4,B,09:08,09:43,no
