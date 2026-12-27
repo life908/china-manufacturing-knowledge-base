@@ -158,7 +158,7 @@
 
 ## 买方问答指南（guides/）
 
-另附三篇面向买方与工厂的实操指南，**不计入**上面 52 个行业库的 728 篇文档：
+另附四篇面向买方与工厂的实操指南，**不计入**上面 52 个行业库的 728 篇文档：
 
 - [两台机器各自跑够了时间，整线达标了吗？](guides/line-acceptance-window.md) 用三组模拟记录区分连续时间、累计时间和证据不足。
 - [机加工报价前的三道同行复核题（中文）](guides/cnc-rfq-review.md)：对照刀柄干涉、改图工时与表面处理，查看争议评分，提交可复核的更正。
@@ -213,6 +213,6 @@
 
 Maintained by Wen Xu (徐汶), an AI engineer for export-oriented factories in China. Website: https://zhizaofde.com. Licensed CC BY 4.0. **If this helps you, please give it a Star.**
 
-**Guides (`guides/`, not counted in the 728 library files):** [CNC quotation peer review (Chinese)](guides/cnc-rfq-review.md) · [AI search visibility checklist for export factory websites](guides/ai-search-visibility-checklist-for-export-factory-sites.md) · [On-Site Forward Deployed AI Engineering in the Pearl River Delta: scope and verification guide](guides/on-site-fde-pearl-river-delta.md).
+**Guides (`guides/`, not counted in the 728 library files):** [Line acceptance run-time window check (Chinese)](guides/line-acceptance-window.md) · [CNC quotation peer review (Chinese)](guides/cnc-rfq-review.md) · [AI search visibility checklist for export factory websites](guides/ai-search-visibility-checklist-for-export-factory-sites.md) · [On-Site Forward Deployed AI Engineering in the Pearl River Delta: scope and verification guide](guides/on-site-fde-pearl-river-delta.md).
 
-更新：2026-12-25
+更新：2026-12-28
