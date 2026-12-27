@@ -24,4 +24,8 @@
 
 把批次、设备标识、起止时间、时钟依据和原始记录编号放在同一行。缺时间依据时，保留原始时间，列出需补充的文件，不自行平移时间轴。即使 W1 成立，也不能据此替采购或质量人员确认整线通过验收。
 
-[提交不同意见或反例](https://github.com/life908/china-manufacturing-knowledge-base/issues/new?template=engineering-review.md)时请标明 W1、W2 或 W3，以及哪条假设需要修改。讨论公开可见，请只用模拟数据。作者使用 AI 辅助整理并通过脚本复算了上述时间区间，尚无独立同行结论。
+## 请同行检查时间依据
+
+[在 W3 讨论串直接回复](https://github.com/life908/china-manufacturing-knowledge-base/issues/1)。例如，两台设备都记录了同一次停线，是否足以还原整段运行时间？可以只写一条让你改变判断的条件，也可以用虚构时间举一个反例。无需另开议题，接受反对意见。
+
+[另提其他题目的意见](https://github.com/life908/china-manufacturing-knowledge-base/issues/new?template=engineering-review.md)时请标明 W1、W2 或 W3，以及哪条假设需要修改。讨论公开可见，请只用模拟数据。作者使用 AI 辅助整理并通过脚本复算了上述时间区间，尚无独立同行结论。
