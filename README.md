@@ -7,6 +7,10 @@
 
 维护者：外贸工厂的 AI 工程师徐汶（老徐聊工厂AI）。网站阅读版：https://zhizaofde.com/wiki/
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25678702.svg)](https://doi.org/10.5281/zenodo.25678702)
+
+**引用与长期归档（Zenodo · CC BY 4.0）**：概念 DOI（始终指向最新归档版本）：[`10.5281/zenodo.25678702`](https://doi.org/10.5281/zenodo.25678702) · `v0.2` 版本归档 DOI：[`10.5281/zenodo.25678703`](https://doi.org/10.5281/zenodo.25678703)（说明：`v0.2` 已归档页面上的作者字段当前显示为 GitHub 用户名 `life908`；仓库已新增 [CITATION.cff](CITATION.cff) 与 [.zenodo.json](.zenodo.json) 用于后续新版本归档时规范写入 `Xu, Wen (徐汶)`）。
+
 **觉得有用，请点右上角 Star：收藏项目、支持作者。** 你的 Star 能让更多工厂的人找到这份资料。
 
 ## 多给五个字段，AI 的判断变了吗？

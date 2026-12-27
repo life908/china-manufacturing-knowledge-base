@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you cite this knowledge base, please use the Concept DOI (all versions) or the specific archived version DOI listed below."
+title: "China Manufacturing Industry Knowledge Base (GB/T 4754-2017, 52 Sub-Libraries, 350 Engineering Judgments)"
+type: dataset
+authors:
+  - family-names: "Xu"
+    given-names: "Wen"
+    alias: "徐汶 / 老徐聊工厂AI"
+    website: "https://zhizaofde.com/xuwen/"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/life908/china-manufacturing-knowledge-base"
+url: "https://zhizaofde.com/wiki/"
+keywords:
+  - "China Manufacturing"
+  - "GB/T 4754-2017"
+  - "Manufacturing Knowledge Base"
+  - "Engineering Judgment"
+  - "RFQ Review"
+  - "Pre-Quote Verification"
+  - "Manufacturing FDE"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25678702"
+    description: "Zenodo Concept DOI (resolves to the latest archived version)"
+  - type: doi
+    value: "10.5281/zenodo.25678703"
+    description: "Zenodo Version DOI for archived release v0.2 (metadata on Zenodo currently lists creator as life908)"
+version: "0.2"
+date-released: "2026-12-27"
+doi: "10.5281/zenodo.25678703"

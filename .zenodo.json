@@ -1,0 +1,35 @@
+{
+  "title": "China Manufacturing Industry Knowledge Base (GB/T 4754-2017, 52 Sub-Libraries, 350 Engineering Judgments)",
+  "upload_type": "dataset",
+  "description": "Open-source Chinese manufacturing reference knowledge base organized along China's national standard GB/T 4754-2017 (31 categories, 52 sub-libraries, 728 structured Markdown documents), plus 350 editorial engineering judgments, 100 public-record case reviews, and reproducible simulated blind tests for pre-quote review. AI-assisted drafts under continuous human verification; verify against primary sources and project conditions before actual quoting, compliance decisions, or contracts.",
+  "creators": [
+    {
+      "name": "Xu, Wen (徐汶)",
+      "affiliation": "ZhizaoFDE (zhizaofde.com)"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "language": "zho",
+  "keywords": [
+    "China Manufacturing",
+    "GB/T 4754-2017",
+    "Manufacturing Knowledge Base",
+    "Engineering Judgment",
+    "RFQ Review",
+    "Pre-Quote Verification",
+    "Manufacturing FDE"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zhizaofde.com/wiki/",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/life908/china-manufacturing-knowledge-base",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Concept DOI: 10.5281/zenodo.25678702 (always resolves to latest archived release). Release v0.2 DOI: 10.5281/zenodo.25678703 (existing v0.2 metadata on Zenodo currently lists creator as 'life908'; this .zenodo.json applies to future releases)."
+}
